@@ -1,0 +1,10 @@
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.tar.gz
+*.zip
+data/
+venv/
+.env
+.DS_Store
