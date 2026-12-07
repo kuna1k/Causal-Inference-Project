@@ -1,10 +1,22 @@
+# data: download Criteo Uplift v2.1 into data/ (see README); never committed
+data/
 *.csv
+*.csv.gz
 *.parquet
 *.pkl
 *.joblib
-*.tar.gz
 *.zip
-data/
+*.tar.gz
+# small result tables are part of the repo
+!results/*.csv
+
+# local
+.venv/
 venv/
+__pycache__/
+.pytest_cache/
 .env
 .DS_Store
+# superseded first version (500K-row sample), kept locally for comparison only
+processed_data/
+results_v1_500k_sample/

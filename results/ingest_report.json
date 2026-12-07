@@ -1,0 +1,15 @@
+{
+  "source": "criteo-research-uplift-v2.1.csv",
+  "rows_read": 13979592,
+  "rows_written": 13979592,
+  "rows_rejected": 0,
+  "reject_reasons": {},
+  "treatment_share": 0.85,
+  "conversion_rate": 0.002917,
+  "visit_rate": 0.046992,
+  "test_share": 0.199975,
+  "chunk_rows": 100000,
+  "csv_mb": 3097.6,
+  "parquet_mb": 175.2,
+  "seconds": 15.1
+}
