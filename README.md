@@ -108,3 +108,9 @@ differently: it bootstrapped the model's own predictions, and used a custom Qini
 13,979,592 rows and the definitions above, and supersedes those numbers.
 
 Data: Diemert et al., *A Large Scale Benchmark for Uplift Modeling* (Criteo AI Lab, 2018), CC BY-NC-SA 4.0.
+
+## Tools
+
+Built with [Claude Code](https://claude.com/claude-code) as an AI pair programmer. It helped audit the first
+sandbox version's metrics, rebuild the pipeline to run on the full dataset, and extract the analytics reported
+above. Every number in this README can be reproduced with `python -m adlift.ingest && python -m adlift.pipeline`.
